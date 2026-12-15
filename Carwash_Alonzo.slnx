@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="carwash.asp/carwash.api.csproj" />
+  <Project Path="carwash.domain/carwash.domain.csproj" />
+  <Project Path="carwash.infrastructure/carwash.infrastructure.csproj" />
+  <Project Path="Carwash_Alonzo/Carwash_Alonzo.csproj" Id="091602e5-7cc0-4389-8d53-e63568688480" />
+  <Project Path="Carwash.Desktop/Carwash.Desktop.csproj" />
+</Solution>

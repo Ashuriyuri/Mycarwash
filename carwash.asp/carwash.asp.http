@@ -1,0 +1,12 @@
+
+### Create Company
+
+POST https://localhost:7194/companies
+Content-Type: application/json
+
+{
+  "companyCode": "COMP001",
+  "companyName": "ShineHub Carwash",
+  "isActive": true,
+  "createdAt": "2026-11-19T12:00:00"
+}

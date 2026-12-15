@@ -1,0 +1,6 @@
+@carwash.api_HostAddress = http://localhost:5085
+
+GET {{carwash.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

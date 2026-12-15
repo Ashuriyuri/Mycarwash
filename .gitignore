@@ -1,0 +1,19 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+TestResults/
+Publish/
+
+# Local AI / editor scratch folders
+.agents/
+.aider-desk/
+skills-lock.json
+
+# OS files
+Thumbs.db
+.DS_Store
